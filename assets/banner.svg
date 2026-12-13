@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="lockguard">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a12"/><stop offset="0.55" stop-color="#0c1222"/><stop offset="1" stop-color="#120a1f"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b81"/><stop offset="1" stop-color="#ffb86b"/></linearGradient>
+  <radialGradient id="glow" cx="0.82" cy="0.45" r="0.42"><stop offset="0" stop-color="#ffb86b" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb86b" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+</defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+<rect width="1280" height="420" rx="20" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<g transform="translate(1010,210)">
+  <circle r="128" fill="none" stroke="url(#ac)" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 10"/>
+  <circle r="96" fill="none" stroke="url(#ac)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M0-74 L62-50 V4 C62 46 34 70 0 86 C-34 70 -62 46 -62 4 V-50 Z" fill="#0b1020" stroke="url(#ac)" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="-24" y="-4" width="48" height="38" rx="7" fill="none" stroke="url(#ac)" stroke-width="5"/><path d="M-14 -4 V-18 A14 14 0 0 1 14 -18 V-4" fill="none" stroke="url(#ac)" stroke-width="5"/><circle cx="0" cy="13" r="5" fill="url(#ac)"/><rect x="-2" y="15" width="4" height="9" fill="url(#ac)"/>
+</g>
+<text x="96" y="104" font-family="JetBrains Mono,Menlo,Consolas,monospace" font-size="17" fill="#ff6b81" letter-spacing="3">ABZARINO SECURITY LABS · SUPPLY CHAIN</text>
+<text x="94" y="180" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="74" font-weight="800" fill="#f5f7fb" letter-spacing="-1.5">lockguard</text>
+<rect x="96" y="204" width="120" height="5" rx="2.5" fill="url(#ac)"/>
+<text x="96" y="252" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#aeb8cc">Review every dependency change before it ships.</text>
+<text x="96" y="286" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#77829a">Typosquats · hijacked releases · install scripts · git deps · dependency confusion · licenses</text>
+<g transform="translate(96,318)"><rect width="59" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="30" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">npm</text></g><g transform="translate(169,318)"><rect width="68" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="34" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">PyPI</text></g><g transform="translate(251,318)"><rect width="77" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="38" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">Cargo</text></g><g transform="translate(342,318)"><rect width="51" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="26" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">Go</text></g><g transform="translate(407,318)"><rect width="137" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="68" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">PR diff mode</text></g><g transform="translate(558,318)"><rect width="77" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#ff6b81" stroke-opacity="0.45"/><text x="38" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">SARIF</text></g>
+</svg>

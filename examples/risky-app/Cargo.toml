@@ -1,0 +1,10 @@
+[package]
+name = "acme-signer"
+version = "0.1.0"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+rand = "*"
+acme-crypto = { git = "https://github.com/acme/acme-crypto" }

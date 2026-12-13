@@ -1,0 +1,6 @@
+- id: lockguard
+  name: lockguard (dependency supply-chain check)
+  entry: lockguard
+  language: python
+  pass_filenames: false
+  files: '(package(-lock)?\.json|npm-shrinkwrap\.json|requirements.*\.txt|pyproject\.toml|Cargo\.(toml|lock)|go\.mod)$'

@@ -1,0 +1,7 @@
+--extra-index-url https://pypi.acme-internal.com/simple
+requests==2.32.3
+reqeusts==2.31.0
+flask>=2.0
+python3-dateutil==2.8.2
+numpy
+git+https://github.com/acme/internal-sdk.git#egg=acme-sdk
