@@ -17,6 +17,9 @@
 
 <p align="center"><img src="assets/demo.svg" alt="lockguard auditing a risky app" width="100%"></p>
 
+
+Created by [@qyyur](https://t.me/qyyur).
+
 ## Why
 
 Lockfile diffs are thousands of lines nobody reads. Attackers know it: one extra letter (`expresss`), one `postinstall: curl … | sh`, one `--extra-index-url`, one compromised patch release — and CI hands them your tokens. Vulnerability scanners only catch *known CVEs*; lockguard catches the **structural** red flags that precede them.
@@ -115,3 +118,7 @@ New hijacked-release advisories, popular package names and ecosystems are very w
 MIT © Abzarino Security — part of the [Abzarino Security Labs](https://github.com/iliyaghobady403-ops) toolset.
 
 ⭐ If lockguard stopped a bad dependency from landing, a star helps others find it.
+
+## Creator
+
+Created by [@qyyur](https://t.me/qyyur) · Telegram: https://t.me/qyyur
